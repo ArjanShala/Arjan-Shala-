@@ -12,7 +12,7 @@
 
 ---
 
-### 👨‍💻 Über mich (`arjan.json`)
+### 👨‍💻 Über mich (`arjan.shala`)
 
 ```json
 {
